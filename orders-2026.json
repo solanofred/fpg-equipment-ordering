@@ -17269,5 +17269,33 @@
     ],
     "total": 3082,
     "notes": "None"
+  },
+  {
+    "id": "ORD-2026-1796166817546",
+    "status": "New",
+    "submittedAt": "2026-12-01T23:13:37.546Z",
+    "year": 2026,
+    "submitterName": "Mindy Rocha-Barella",
+    "submitterEmail": "mindy.rocha-barella@foundationpartners.com",
+    "recipientName": "Tiffany Cole",
+    "recipientEmail": "tiffany.cole@beckstributecenter.com",
+    "locationId": "WABTC",
+    "shipTo": "405 5th Ave S, Edmonds, WA 98020",
+    "items": [
+      {
+        "title": "Laptop",
+        "price": 1955,
+        "quantity": 1,
+        "total": 1955,
+        "components": [
+          {
+            "name": "Lenovo T14 Gen 6 - 32GB/512GB/Intel U7",
+            "price": 1700
+          }
+        ]
+      }
+    ],
+    "total": 1955,
+    "notes": "None"
   }
 ]
