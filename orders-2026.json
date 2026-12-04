@@ -17337,5 +17337,33 @@
     ],
     "total": 2300,
     "notes": "None"
+  },
+  {
+    "id": "ORD-2026-1796409447277",
+    "status": "New",
+    "submittedAt": "2026-12-04T18:37:27.277Z",
+    "year": 2026,
+    "submitterName": "Joseph Delaney",
+    "submitterEmail": "Joseph.Delaney@baldwincremation.com",
+    "recipientName": "Kimberly Delgado-Fernandez",
+    "recipientEmail": "Joseph.Delaney@foundationpartners.com",
+    "locationId": "FLMFM",
+    "shipTo": "4320 Colonial Blvd, Fort Myers, FL 33966",
+    "items": [
+      {
+        "title": "Laptop",
+        "price": 1955,
+        "quantity": 1,
+        "total": 1955,
+        "components": [
+          {
+            "name": "Lenovo T14 Gen 6 - 32GB/512GB/Intel U7",
+            "price": 1700
+          }
+        ]
+      }
+    ],
+    "total": 1955,
+    "notes": "None"
   }
 ]
