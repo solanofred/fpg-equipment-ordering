@@ -17297,5 +17297,45 @@
     ],
     "total": 1955,
     "notes": "None"
+  },
+  {
+    "id": "ORD-2026-1796406682911",
+    "status": "New",
+    "submittedAt": "2026-12-04T17:51:22.911Z",
+    "year": 2026,
+    "submitterName": "Julio Morales",
+    "submitterEmail": "Julio.Morales@bogatiurns.com",
+    "recipientName": "Julio Morales",
+    "recipientEmail": "julio.morales@bogatiurns.com",
+    "locationId": "FLBOG",
+    "shipTo": "1730 Independence Blvd., Sarasota, FL 34234",
+    "items": [
+      {
+        "title": "Laptop",
+        "price": 1955,
+        "quantity": 1,
+        "total": 1955,
+        "components": [
+          {
+            "name": "Lenovo T14 Gen 6 - 32GB/512GB/Intel U7",
+            "price": 1700
+          }
+        ]
+      },
+      {
+        "title": "Dock",
+        "price": 345,
+        "quantity": 1,
+        "total": 345,
+        "components": [
+          {
+            "name": "Lenovo ThinkPad Hybrid USB-C Dock",
+            "price": 300
+          }
+        ]
+      }
+    ],
+    "total": 2300,
+    "notes": "None"
   }
 ]
