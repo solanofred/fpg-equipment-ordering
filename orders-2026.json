@@ -17405,5 +17405,45 @@
     ],
     "total": 2200,
     "notes": "None"
+  },
+  {
+    "id": "ORD-2026-1796662528537",
+    "status": "New",
+    "submittedAt": "2026-12-07T16:55:28.538Z",
+    "year": 2026,
+    "submitterName": "Isla Bravo",
+    "submitterEmail": "Isla.Bravo@azlegacyfuneralhome.com",
+    "recipientName": "Jennifer Nyland",
+    "recipientEmail": "jennifer.nyland@azlegacyfuneralhome.com",
+    "locationId": "AZLGC",
+    "shipTo": "1374 N. Arizona Ave., Chandler, AZ 85225",
+    "items": [
+      {
+        "title": "Laptop",
+        "price": 1955,
+        "quantity": 1,
+        "total": 1955,
+        "components": [
+          {
+            "name": "Lenovo T14 Gen 6 - 32GB/512GB/Intel U7",
+            "price": 1700
+          }
+        ]
+      },
+      {
+        "title": "Headset",
+        "price": 40.25,
+        "quantity": 1,
+        "total": 40.25,
+        "components": [
+          {
+            "name": "Poly Blackwire 3210 Monoear USB-C/A",
+            "price": 35
+          }
+        ]
+      }
+    ],
+    "total": 1995.25,
+    "notes": "None"
   }
 ]
