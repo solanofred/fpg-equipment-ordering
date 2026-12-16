@@ -17445,5 +17445,33 @@
     ],
     "total": 1995.25,
     "notes": "None"
+  },
+  {
+    "id": "ORD-2026-1797430975670",
+    "status": "New",
+    "submittedAt": "2026-12-16T14:22:55.670Z",
+    "year": 2026,
+    "submitterName": "Noah Watry",
+    "submitterEmail": "noah.watry@nitardyfuneralhome.com",
+    "recipientName": "Sherry Paisley",
+    "recipientEmail": "sherry.paisley@foundationpartners.com",
+    "locationId": "WINIF",
+    "shipTo": "900 W. Racine St.\nJefferson, WI 53549",
+    "items": [
+      {
+        "title": "Laptop",
+        "price": 1955,
+        "quantity": 1,
+        "total": 1955,
+        "components": [
+          {
+            "name": "Lenovo T14 Gen 6 - 32GB/512GB/Intel U7",
+            "price": 1700
+          }
+        ]
+      }
+    ],
+    "total": 1955,
+    "notes": "None"
   }
 ]
