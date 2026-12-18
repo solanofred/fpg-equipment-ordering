@@ -17473,5 +17473,37 @@
     ],
     "total": 1955,
     "notes": "None"
+  },
+  {
+    "id": "ORD-2026-1797612280762",
+    "status": "New",
+    "submittedAt": "2026-12-18T16:44:40.762Z",
+    "year": 2026,
+    "submitterName": "Mindy Rocha-Barella",
+    "submitterEmail": "mindy.rocha-barella@foundationpartners.com",
+    "recipientName": "Nathan Chesshir",
+    "recipientEmail": "Nathan.Chesshir@foundationpartners.com",
+    "locationId": "WAFCP",
+    "shipTo": "4008 66th Street Gig Harbor, WA 98335",
+    "items": [
+      {
+        "title": "Laptop with Dock",
+        "price": 2400,
+        "quantity": 1,
+        "total": 2400,
+        "components": [
+          {
+            "name": "Lenovo T14 - 32GB/512GB/Intel U7",
+            "price": 1750
+          },
+          {
+            "name": "Lenovo ThinkPad Hybrid USB-C Dock",
+            "price": 300
+          }
+        ]
+      }
+    ],
+    "total": 2400,
+    "notes": "None"
   }
 ]
