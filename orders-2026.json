@@ -17505,5 +17505,33 @@
     ],
     "total": 2400,
     "notes": "None"
+  },
+  {
+    "id": "ORD-2026-1798489923557",
+    "status": "New",
+    "submittedAt": "2026-12-28T20:32:03.558Z",
+    "year": 2026,
+    "submitterName": "Olive Guajardo",
+    "submitterEmail": "Olive.Guajardo@sharelife.com",
+    "recipientName": "Frey Gwenn",
+    "recipientEmail": "Frey.Gwenn@foundationpartners.com",
+    "locationId": "ORPMM",
+    "shipTo": "6705 SE 14th Ave, Portland, OR 97202",
+    "items": [
+      {
+        "title": "Laptop",
+        "price": 1955,
+        "quantity": 1,
+        "total": 1955,
+        "components": [
+          {
+            "name": "Lenovo T14 Gen 6 - 32GB/512GB/Intel U7",
+            "price": 1700
+          }
+        ]
+      }
+    ],
+    "total": 1955,
+    "notes": "None"
   }
 ]
