@@ -17533,5 +17533,41 @@
     ],
     "total": 1955,
     "notes": "None"
+  },
+  {
+    "id": "ORD-2026-1798744919104",
+    "status": "New",
+    "submittedAt": "2026-12-31T19:21:59.104Z",
+    "year": 2026,
+    "submitterName": "Daisy Echevarria",
+    "submitterEmail": "Daisy.Echevarria@foundationpartners.com",
+    "recipientName": "Jostin Molina",
+    "recipientEmail": "Not provided",
+    "locationId": "FLMAP",
+    "shipTo": "2036 Sprint Blvd. Suite #10, Apopka, FL 32703",
+    "items": [
+      {
+        "title": "Desktop (TIO) with Additional Monitor",
+        "price": 1794,
+        "quantity": 1,
+        "total": 1794,
+        "components": [
+          {
+            "name": "Lenovo M75q Gen 5 - 32GB/512GB/R5-8500",
+            "price": 1100
+          },
+          {
+            "name": "Lenovo Tiny-in-One 24\" LED",
+            "price": 290
+          },
+          {
+            "name": "Lenovo ThinkVision 24\" LED",
+            "price": 170
+          }
+        ]
+      }
+    ],
+    "total": 1794,
+    "notes": "None"
   }
 ]
